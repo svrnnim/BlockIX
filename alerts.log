@@ -1,0 +1,648 @@
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-15 05:23:30.111912
+Attack Type: Possible Port Scan
+Source IP: 192.168.1.100
+Details: 10 ports scanned
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-15 05:28:38.319579
+Attack Type: Possible SYN Flood
+Source IP: 192.168.1.50
+Details: 20 SYN packets within 5 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-15 05:32:45.000537
+Attack Type: Possible ICMP Flood
+Source IP: 192.168.1.60
+Details: 50 ICMP packets within 5 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-15 08:54:07.400161
+Attack Type: Possible Port Scan
+Source IP: 192.168.1.100
+Details: 10 ports scanned within 10 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-16 13:57:51.248157
+Attack Type: There is a possible SYN flood
+Source IP: 192.168.1.50
+Details: 20 SYN packets in 5 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-16 13:58:29.242769
+Attack Type: There is a possible SYN flood
+Source IP: 192.168.1.50
+Details: 20 SYN packets in 5 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-16 13:59:07.269385
+Attack Type: There is a possible ICMP flood
+Source IP: 192.168.1.60
+Details: 50 ICMP packets in 5 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-16 14:13:21.873343
+Attack Type: There is a possible SYN flood
+Source IP: 192.168.1.50
+Details: 20 SYN packets in 5 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-16 14:34:48.239642
+Attack Type: Checking for possible port scans
+Source IP: 100.127.255.165
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-16 14:34:53.592940
+Attack Type: There is a possible SYN flood
+Source IP: 192.168.1.50
+Details: 20 SYN packets in 5 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-16 14:35:01.290596
+Attack Type: Checking for possible port scans
+Source IP: 100.127.255.165
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-16 14:35:01.516436
+Attack Type: There is a possible SYN flood
+Source IP: 192.168.1.193
+Details: 20 SYN packets in 5 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-16 14:35:47.673754
+Attack Type: Checking for possible port scans
+Source IP: 100.127.255.165
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-16 14:35:53.147723
+Attack Type: Checking for possible port scans
+Source IP: 100.127.255.165
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-16 14:36:53.968246
+Attack Type: Checking for possible port scans
+Source IP: 100.127.255.165
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-16 19:12:22.686943
+Attack Type: There is a possible SYN flood
+Source IP: 192.168.1.50
+Details: 20 SYN packets in 5 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-19 16:46:46.071725
+Attack Type: There is a possible SYN flood
+Source IP: 192.168.1.50
+Details: 20 SYN packets in 5 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-19 16:51:02.676898
+Attack Type: There is a possible SYN flood
+Source IP: 192.168.1.50
+Details: 20 SYN packets in 5 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-19 16:53:39.262781
+Attack Type: There is a possible SYN flood
+Source IP: 192.168.1.50
+Details: 20 SYN packets in 5 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-19 16:54:54.634408
+Attack Type: There is a possible SYN flood
+Source IP: 192.168.1.50
+Details: 20 SYN packets in 5 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-19 17:04:09.324913
+Attack Type: There is a possible SYN flood
+Source IP: 192.168.1.50
+Details: 20 SYN packets in 5 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-19 17:28:54.628991
+Attack Type: There is a possible SYN flood
+Source IP: 192.168.1.50
+Details: 20 SYN packets in 5 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-21 12:29:41.902558
+Attack Type: There is a possible SYN flood
+Source IP: 192.168.1.50
+Details: 20 SYN packets in 5 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:32:26.386177
+Attack Type: Checking for possible port scans
+Source IP: 100.127.255.165
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:27.608777
+Attack Type: There is a possible SYN flood
+Source IP: 192.168.1.193
+Details: 20 SYN packets in 5 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:27.940712
+Attack Type: Checking for possible port scans
+Source IP: 104.208.16.94
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:28.236880
+Attack Type: Checking for possible port scans
+Source IP: 104.208.16.94
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:28.397381
+Attack Type: Checking for possible port scans
+Source IP: 104.208.16.94
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:28.508901
+Attack Type: There is a possible SYN flood
+Source IP: 192.168.1.193
+Details: 20 SYN packets in 5 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:28.599420
+Attack Type: Checking for possible port scans
+Source IP: 104.208.16.94
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:28.692551
+Attack Type: There is a possible SYN flood
+Source IP: 192.168.1.193
+Details: 20 SYN packets in 5 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:28.825365
+Attack Type: Checking for possible port scans
+Source IP: 104.208.16.94
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:29.043557
+Attack Type: Checking for possible port scans
+Source IP: 104.208.16.94
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:29.188431
+Attack Type: Checking for possible port scans
+Source IP: 104.208.16.94
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:29.328180
+Attack Type: Checking for possible port scans
+Source IP: 104.208.16.94
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:29.526028
+Attack Type: Checking for possible port scans
+Source IP: 104.208.16.94
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:29.767843
+Attack Type: Checking for possible port scans
+Source IP: 104.208.16.94
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:29.944158
+Attack Type: Checking for possible port scans
+Source IP: 104.208.16.94
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:30.104547
+Attack Type: Checking for possible port scans
+Source IP: 104.208.16.94
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:30.271205
+Attack Type: Checking for possible port scans
+Source IP: 104.208.16.94
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:30.369729
+Attack Type: Checking for possible port scans
+Source IP: 104.208.16.94
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:30.608271
+Attack Type: Checking for possible port scans
+Source IP: 104.208.16.94
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:30.824937
+Attack Type: Checking for possible port scans
+Source IP: 104.208.16.94
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:31.188889
+Attack Type: Checking for possible port scans
+Source IP: 104.208.16.94
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:31.443702
+Attack Type: Checking for possible port scans
+Source IP: 104.208.16.94
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:31.725390
+Attack Type: Checking for possible port scans
+Source IP: 104.208.16.94
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:31.904293
+Attack Type: Checking for possible port scans
+Source IP: 104.208.16.94
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:32.051184
+Attack Type: Checking for possible port scans
+Source IP: 104.208.16.94
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:32.212255
+Attack Type: Checking for possible port scans
+Source IP: 104.208.16.94
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:32.827437
+Attack Type: Checking for possible port scans
+Source IP: 104.208.16.94
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:32.900494
+Attack Type: Checking for possible port scans
+Source IP: 104.208.16.94
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:32.999299
+Attack Type: Checking for possible port scans
+Source IP: 104.208.16.94
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:34.269429
+Attack Type: There is a possible SYN flood
+Source IP: 192.168.1.193
+Details: 20 SYN packets in 5 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:34.460709
+Attack Type: Checking for possible port scans
+Source IP: 52.168.117.175
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:34.809377
+Attack Type: Checking for possible port scans
+Source IP: 52.168.117.175
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:35.025797
+Attack Type: Checking for possible port scans
+Source IP: 52.168.117.175
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:35.378366
+Attack Type: Checking for possible port scans
+Source IP: 52.168.117.175
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:35.728737
+Attack Type: Checking for possible port scans
+Source IP: 52.168.117.175
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:35.949263
+Attack Type: Checking for possible port scans
+Source IP: 52.168.117.175
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:36.017816
+Attack Type: Checking for possible port scans
+Source IP: 52.168.117.175
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:36.138611
+Attack Type: Checking for possible port scans
+Source IP: 52.168.117.175
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:37.501426
+Attack Type: There is a possible SYN flood
+Source IP: 192.168.1.193
+Details: 20 SYN packets in 5 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:37.761915
+Attack Type: Checking for possible port scans
+Source IP: 52.168.117.175
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:51.340909
+Attack Type: There is a possible SYN flood
+Source IP: 192.168.1.193
+Details: 20 SYN packets in 5 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:35:51.596567
+Attack Type: Checking for possible port scans
+Source IP: 20.184.175.13
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:36:19.739726
+Attack Type: There is a possible SYN flood
+Source IP: 192.168.1.193
+Details: 20 SYN packets in 5 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:36:19.819399
+Attack Type: Checking for possible port scans
+Source IP: 20.42.65.90
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:36:24.147679
+Attack Type: Checking for possible port scans
+Source IP: 20.42.65.90
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:36:25.443382
+Attack Type: There is a possible SYN flood
+Source IP: 192.168.1.193
+Details: 20 SYN packets in 5 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:36:25.662066
+Attack Type: Checking for possible port scans
+Source IP: 20.42.65.90
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:36:27.192432
+Attack Type: Checking for possible port scans
+Source IP: 20.42.65.90
+Details: 15 are different ports accessed within 15 seconds
+==================================================
+
+==================================================
+INTRUSION ALERT
+==================================================
+Time: 2026-07-25 15:36:28.463665
+Attack Type: There is a possible SYN flood
+Source IP: 192.168.1.193
+Details: 20 SYN packets in 5 seconds
+==================================================

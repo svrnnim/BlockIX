@@ -120,8 +120,8 @@ After changes:
 {
     "users": [
         {
-            "username": "swornim",
-            "password": "swormin123"
+            "username": "example",
+            "password": "example123"
         }
     ]
 }
